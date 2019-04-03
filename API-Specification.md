@@ -1,4 +1,4 @@
-In case of logic error, all requests will return a [ServerError](../Common-objects-definitions#ServerError). Posible status' values for each request are listed in corresponding page.
+In case of logic error, all requests will return a [ServerError](../Common-objects-definitions#ServerError). Possible status' values for each request are listed in corresponding page.
 
 * [[Common objects definitions]]
 * [[Create user]]
