@@ -12,7 +12,7 @@ A password must be:
 * At least 8 chars, no max
 * At least a number
 * At least a letter
-* At least a special char (`_!#?%&+-*/=@`)
+* At least a special char (`_!#?%&+-*/=@()[]<>"'.:;,~`)
 
 An email must be:
 TODO
