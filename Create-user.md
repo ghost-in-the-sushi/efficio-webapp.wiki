@@ -8,11 +8,9 @@
   * USERNAME_TAKEN(100)
 
 # Fields validity
-A password must be:
-* At least 8 chars, no max
-* At least a number
-* At least a letter
-* At least a special char from `_!#?%&+-*/=@()[]<>"'.:;,~`
+`password` must pass [zxcvbn](https://github.com/dropbox/zxcvbn) with an entropy of 2 minimum.
 
-An email must be:
-TODO
+`email` must pass Django EmailValidator and HTML5 specs.
+See https://github.com/Keats/validator/blob/master/validator/src/validation/email.rs
+
+`username` should verify regex // TODO
