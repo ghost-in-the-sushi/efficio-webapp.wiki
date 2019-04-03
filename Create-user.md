@@ -1,4 +1,5 @@
-* Request: POST/user
+# Request
+* POST `/user`
 * Body: `{ email: string, username: string, password: string }`
 * Result: [Token](../Common-objects-definitions#Token)
 * Errors status: 
@@ -6,11 +7,12 @@
     * missing fields or validation of a field failed (see below)
   * USERNAME_TAKEN(100)
 
-# Password validity
+# Fields validity
+A password must be:
 * At least 8 chars, no max
 * At least a number
 * At least a letter
 * At least a special char (`_!#?%&+-*=@`)
 
-# Email validity
+An email must be:
 TODO
