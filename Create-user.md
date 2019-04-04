@@ -13,4 +13,4 @@
 `email` must pass Django EmailValidator and HTML5 specs.
 See https://github.com/Keats/validator/blob/master/validator/src/validation/email.rs
 
-`username` should verify regex // TODO
+`username` should verify regex `^[a-zA-Z][0-9a-zA-Z_]*`
