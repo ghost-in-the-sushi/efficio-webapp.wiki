@@ -8,7 +8,7 @@
   * USERNAME_TAKEN(100)
 
 # Fields validity
-`password` must pass [zxcvbn](https://github.com/dropbox/zxcvbn) with an entropy of xxx minimum (TODO wich score?).
+`password` must pass [zxcvbn](https://github.com/dropbox/zxcvbn) with an entropy of 2 minimum.
 from Dropbox's repository:
 ```
 0 # too guessable: risky password. (guesses < 10^3)
