@@ -3,6 +3,7 @@ In case of logic error, all requests will return a [ServerError](../Common-objec
 * [[Common objects definitions]]
 * [[Create user]]
 * [[Login]]
+* [[Logout]]
 * [[Delete user]]
 * [[Create store]]
 * [[Edit store]]
