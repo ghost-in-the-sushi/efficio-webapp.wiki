@@ -1,7 +1,7 @@
 # Request
 * POST `/logout`
 * Body: none
-* Header: [Token](../Common-objects-definitions#Token)
+* Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
   * UNAUTHORISED(200)
