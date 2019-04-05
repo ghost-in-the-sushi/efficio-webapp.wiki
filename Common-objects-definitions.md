@@ -11,6 +11,11 @@
 { session_token: string }
 ```
 
+# HeaderAuth
+```
+session_token : string
+```
+
 # Auth
 ```
 { 
