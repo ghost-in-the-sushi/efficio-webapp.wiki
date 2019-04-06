@@ -21,3 +21,5 @@ from Dropbox's repository:
 See https://github.com/Keats/validator/blob/master/validator/src/validation/email.rs
 
 `username` should verify regex `^[a-zA-Z][0-9a-zA-Z_]*`
+
+`username` must be unique, comparison is done lowercase.
