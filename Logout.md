@@ -4,5 +4,5 @@
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
-  * UNAUTHORISED(200)
+  * UNAUTHORISED(500)
     * no session found with this Token
