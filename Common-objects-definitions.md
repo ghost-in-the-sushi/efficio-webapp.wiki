@@ -13,7 +13,7 @@
 
 # HeaderAuth
 ```
-session_token : string
+x-auth-token: string
 ```
 
 # Auth
