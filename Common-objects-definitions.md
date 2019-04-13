@@ -41,11 +41,11 @@ x-auth-token: string
 }
 ```
 
-# Section
+# Aisle
 ```
 {
   name:string, 
-  section_id:string, 
+  aisle_id:string, 
   sort_weight:float, 
   products:Product[]
 }
