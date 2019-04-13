@@ -7,6 +7,6 @@
   * UNAUTHORISED(400)
     * not logged in
   * PERMISSION_DENIED(401)
-    * aisle does not belong to user
+    * resource does not belong to user
   * INVALID_PARAMS(2)
     * missing param
