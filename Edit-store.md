@@ -1,5 +1,5 @@
 # Request
-* PUT `/store/{id}`
+* PUT `/store/<id>`
 * Body: `{ name: string }`
 * Result: 200
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
