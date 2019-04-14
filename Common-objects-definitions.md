@@ -57,8 +57,8 @@ x-auth-token: string
   name: string, 
   product_id: string, 
   sort_weight: float, 
-  state: enum[done|not_done],
+  is_done: bool,
   quantity: int, 
-  unit: enum[unit|gram|ml]
+  unit: enum[Unit|Gram|Ml]
 }
 ```
