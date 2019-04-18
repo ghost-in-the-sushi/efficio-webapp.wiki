@@ -59,6 +59,12 @@ x-auth-token: string
   sort_weight: float, 
   is_done: bool,
   quantity: int, 
-  unit: enum[Unit|Gram|Ml]
+  unit: Unit,
 }
 ```
+
+# Unit
+enum
+* Unit = 0
+* Gram = 1
+* Ml = 2
