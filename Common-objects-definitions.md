@@ -29,7 +29,7 @@ x-auth-token: string
 {
   name:string, 
   store_id:string, 
-  sections:Section[]
+  aisles:Aisle[]
 }
 ```
 
