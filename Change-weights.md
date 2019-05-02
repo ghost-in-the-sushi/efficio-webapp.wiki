@@ -1,6 +1,12 @@
 # Request
 * PUT `/sort_weight`
-* Body: `{ aisles: [{ id: int, sort_weight: float }], products: [{ id: int, sort_weight: float }] }`
+* Body: 
+```
+{ 
+  aisles: [{ id: int, sort_weight: float }], 
+  products: [{ id: int, sort_weight: float }] 
+}
+```
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
