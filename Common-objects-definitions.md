@@ -1,11 +1,3 @@
-# ServerError
-```
-{
-  status: int,
-  msg: string
-}
-```
-
 # Token
 ```
 { session_token: string }
