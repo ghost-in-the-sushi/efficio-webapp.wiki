@@ -4,4 +4,4 @@
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
-  * UNAUTHORISED(400)
+  * UNAUTHORISED(401): not logged in
