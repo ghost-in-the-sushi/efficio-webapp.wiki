@@ -3,9 +3,9 @@
 * Body: `{ email: string, username: string, password: string }`
 * Result: [Token](../Common-objects-definitions#Token)
 * Errors status: 
-  * INVALID_PARAMS(2)
+  * INVALID_PARAMS(412)
     * missing fields or validation of a field failed (see below)
-  * USERNAME_TAKEN(100)
+  * USERNAME_TAKEN(406)
 
 # Fields validity
 `password` must pass [zxcvbn](https://github.com/dropbox/zxcvbn) with an entropy of 2 minimum.
