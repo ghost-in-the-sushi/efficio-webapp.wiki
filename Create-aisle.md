@@ -4,7 +4,7 @@
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: [Aisle](../Common-objects-definitions#Aisle)
 * Errors status: 
-  * UNAUTHORISED(400)
+  * UNAUTHORISED(401)
     * not logged in
-  * INVALID_PARAMS(2)
+  * INVALID_PARAMS(412)
     * missing parameter
