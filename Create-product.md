@@ -12,4 +12,4 @@
     * missing param
 
 # Note
-The creation of a product will affect a weight being `<max weight present in the aisle> + 1`
+The creation of a product will affect a weight being `<max weight present in the aisle> + 1` => need to sort UI on response
