@@ -4,5 +4,5 @@
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: `{ stores: StoreLight[] }`
 * Errors status: 
-  * UNAUTHORISED(400)
+  * UNAUTHORISED(401)
     * not logged in
