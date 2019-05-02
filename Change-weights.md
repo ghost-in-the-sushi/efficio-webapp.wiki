@@ -3,8 +3,8 @@
 * Body: 
 ```
 { 
-  aisles: [{ id: int, sort_weight: float }], 
-  products: [{ id: int, sort_weight: float }] 
+  aisles: [{ id: int, sort_weight: float }, ...], 
+  products: [{ id: int, sort_weight: float }, ...] 
 }
 ```
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
