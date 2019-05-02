@@ -4,11 +4,11 @@
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
-  * UNAUTHORISED(400)
+  * UNAUTHORISED(401)
     * not logged in
-  * PERMISSION_DENIED(401)
+  * PERMISSION_DENIED(403)
     * resource does not belong to user
-  * INVALID_PARAMS(2)
+  * INVALID_PARAMS(412)
     * missing param
 
 # Body
