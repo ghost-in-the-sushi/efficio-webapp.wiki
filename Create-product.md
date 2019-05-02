@@ -11,3 +11,5 @@
   * INVALID_PARAMS(412)
     * missing param
 
+# Note
+The creation of a product will affect a weight being `<max weight present in the aisle> + 1`
