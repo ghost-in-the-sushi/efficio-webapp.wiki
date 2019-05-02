@@ -4,7 +4,7 @@
 * Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
 * Result: [Store](../Common-objects-definitions#Store)
 * Errors status: 
-  * UNAUTHORISED(400)
+  * UNAUTHORISED(401)
     * not logged in
-  * PERMISSION_DENIED(401)
+  * PERMISSION_DENIED(403)
     * resource does not belong to user
