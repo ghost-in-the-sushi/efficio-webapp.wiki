@@ -1,7 +1,7 @@
 # Request
 * POST `/user`
 * Body: `{ email: string, username: string, password: string }`
-* Result: [Token](../Common-objects-definitions#Token)
+* Result: { session_token: String, user_id: String }
 * Errors status: 
   * INVALID_PARAMS(412)
     * missing fields or validation of a field failed (see below)
