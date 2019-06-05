@@ -1,7 +1,7 @@
 # Request
 * PUT `/aisle/<aisle_id>`
 * Body: `{ name: string }`
-* Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
+* Header: [HeaderAuth](./Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
   * UNAUTHORISED(401)
