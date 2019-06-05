@@ -1,8 +1,8 @@
 # Request
 * POST `/aisle/<aisle_id>/product`
 * Body: `{ name: string }`
-* Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
-* Result: [Product](../Common-objects-definitions#Product)
+* Header: [HeaderAuth](./Common-objects-definitions#HeaderAuth)
+* Result: [Product](./Common-objects-definitions#Product)
 * Errors status: 
   * UNAUTHORISED(401)
     * not logged in
