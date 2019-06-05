@@ -1,5 +1,5 @@
 # Request
-* POST `/logout`
+* POST `/logout/<user_id>`
 * Body: none
 * Header: [HeaderAuth](./Common-objects-definitions#headerauth)
 * Result: 200
