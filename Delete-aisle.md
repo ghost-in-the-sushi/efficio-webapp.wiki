@@ -1,7 +1,7 @@
 # Request
 * DELETE `/aisle/<id>`
 * Body: none
-* Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
+* Header: [HeaderAuth](./Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
   * UNAUTHORISED(401): not logged in
