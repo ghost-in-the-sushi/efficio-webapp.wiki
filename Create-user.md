@@ -1,6 +1,6 @@
 # Request
 * POST `/user`
-* Body: `{ email: string, username: string, password: string }`
+* Body: [ConnectionToken](https://github.com/ghost-in-the-sushi/efficio-server/wiki/Common-objects-definitions#connectiontoken)
 * Result: { session_token: String, user_id: String }
 * Errors status: 
   * INVALID_PARAMS(412)
