@@ -1,6 +1,6 @@
-# Token
+# ConnectionToken
 ```
-{ session_token: string }
+{ session_token: string, user_id: string }
 ```
 
 # HeaderAuth
