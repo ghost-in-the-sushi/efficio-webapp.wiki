@@ -2,7 +2,7 @@
 * PUT `/store/<id>`
 * Body: `{ name: string }`
 * Result: 200
-* Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
+* Header: [HeaderAuth](./Common-objects-definitions#HeaderAuth)
   * UNAUTHORISED(401)
     * not logged in
   * PERMISSION_DENIED(403)
