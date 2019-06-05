@@ -7,7 +7,7 @@
   products: [{ id: int, sort_weight: float }, ...] 
 }
 ```
-* Header: [HeaderAuth](../Common-objects-definitions#HeaderAuth)
+* Header: [HeaderAuth](./Common-objects-definitions#HeaderAuth)
 * Result: 200
 * Errors status: 
   * UNAUTHORISED(401)
